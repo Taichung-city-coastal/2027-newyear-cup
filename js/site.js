@@ -61,7 +61,7 @@
       card.append(top, make("h3", "", item.title), make("p", "", item.body));
       const href = safeLink(item.url);
       if (href) {
-        const more = make("a", "text-action", "查看完整公告 ↗");
+        const more = make("a", "text-action", "查看完整公告");
         more.href = href;
         more.target = "_blank";
         more.rel = "noopener noreferrer";
