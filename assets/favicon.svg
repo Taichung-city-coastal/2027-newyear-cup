@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="13" fill="#441320"/>
+  <rect x="5" y="5" width="54" height="54" rx="10" fill="none" stroke="#e7ad5e" stroke-width="2"/>
+  <circle cx="32" cy="32" r="20" fill="#752437"/>
+  <text x="32" y="44" font-size="37" text-anchor="middle" fill="#f2cb8d" font-family="serif" font-weight="bold">賀</text>
+</svg>
