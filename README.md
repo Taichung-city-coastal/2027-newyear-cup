@@ -15,7 +15,7 @@
 
 ## 開啟網站
 
-GitHub Pages 網址：https://taichung-city-coastal.github.io/2027-newyear-cup/
+啟用 GitHub Pages 後的預計網址：https://taichung-city-coastal.github.io/2027-newyear-cup/
 
 直接開啟 `index.html`，或在此資料夾執行 `python -m http.server 8000`，以 `http://localhost:8000/` 預覽。上傳到一般靜態網站空間時，請包含 `.html`、`css/`、`js/`、`assets/`。
 
