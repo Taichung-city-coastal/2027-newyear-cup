@@ -99,8 +99,8 @@
         const info = make("div", "fixture-info");
         info.append(make("strong", "", `${f.home}  VS  ${f.away}`), make("small", "", f.field || "詳細場地待公告"));
         const complete = Number.isInteger(f.homeScore) && Number.isInteger(f.awayScore);
-        const score = make("span", "fixture-score", complete ? `${f.homeScore} : ${f.awayScore}` : "未開賽");
-        card.append(when, info, score);
+        card.append(when, info);
+        if (complete) card.append(make("span", "fixture-score", `${f.homeScore} : ${f.awayScore}`));
         fixturesRoot.append(card);
       });
       const empty = document.querySelector("[data-fixtures-empty]");
