@@ -10,6 +10,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 EVENT_NAME = "2027 臺中賀歲盃全國足球邀請賽"
+REGULATIONS_PDF = "assets/regulations-20261220.pdf"
+SHANHAITUN_URL = "https://www.facebook.com/photo/?fbid=122103609578809957&amp;set=a.122103609590809957"
+GROUP_RULES = [
+    ("U15", "2011/09/01 以後出生", "25 分鐘"),
+    ("U12", "2014/09/01 以後出生", "25 分鐘"),
+    ("U10", "2016/09/01 以後出生", "25 分鐘"),
+    ("U8", "2018/09/01 以後出生", "25 分鐘"),
+    ("U6", "2020/09/01 以後出生", "20 分鐘"),
+    ("U40 爸爸組", "2002/09/01 以前出生", "20 分鐘"),
+    ("U18 媽媽組", "2002/09/01 以前出生", "20 分鐘"),
+]
+GROUP_ROWS = "".join(f'<tr><th scope="row">{group}</th><td>{birth}</td><td>{duration}</td></tr>' for group, birth, duration in GROUP_RULES)
 NAV = [
     ("index.html", "首頁"),
     ("announcements.html", "大會公告"),
@@ -115,7 +127,7 @@ home = """
         <a href="regulations.html" class="quick-card"><span class="quick-index">03 / REGULATIONS</span><span class="quick-body"><strong>競賽規程</strong></span><span class="quick-bottom">賽制與競賽相關規定</span></a>
         <a href="venue-map.html" class="quick-card"><span class="quick-index">04 / LOCATION</span><span class="quick-body"><strong>比賽場地</strong></span><span class="quick-bottom">大甲體育場及交通資訊</span></a>
       </div>
-      <div class="home-update"><span class="update-label"><span class="pulse-dot"></span> 賽事提醒</span><p>詳細賽程、報名與競賽規程將依大會公布資訊更新。</p><a href="announcements.html">查看公告</a></div>
+      <div class="home-update"><span class="update-label"><span class="pulse-dot"></span> 賽事提醒</span><p>12/20 版競賽規程已提供，請確認各組資格及比賽規則。</p><a href="regulations.html">查看競賽規程</a></div>
     </section>"""
 
 
@@ -124,7 +136,7 @@ announcements = page_header("LATEST NEWS / OFFICIAL UPDATES", "大會公告", "�
       <div class="content-title"><span class="eyebrow">OFFICIAL INFORMATION</span><h2>賽事資訊</h2></div>
       <article class="notice-feature">
         <div class="notice-top"><span class="tag tag-bright">主視覺資訊</span><span>2027 NEW YEAR CUP</span></div>
-        <div class="notice-feature-body"><div><h3>2027 臺中賀歲盃<br>全國足球邀請賽</h3><p>活動時間為 2027 年 1 月 22 日至 24 日，地點為大甲體育場。報名、組別及正式賽程等細節，將依大會公告更新。</p><a href="event-info.html" class="text-action">查看賽事資訊</a></div><span class="notice-stamp" aria-hidden="true">賀</span></div>
+        <div class="notice-feature-body"><div><h3>2027 臺中賀歲盃<br>全國足球邀請賽</h3><p>活動時間為 2027 年 1 月 22 日至 24 日，地點為大甲體育場。競賽規程已更新，正式對戰安排依大會公告。</p><a href="event-info.html" class="text-action">查看賽事資訊</a></div><span class="notice-stamp" aria-hidden="true">賀</span></div>
       </article>
       <div id="official-announcements" class="announcement-list" aria-live="polite"></div>
       <div id="announcements-empty" class="quiet-card"><div><h3>更多公告將陸續公布</h3><p>請留意主辦單位最新通知，正式賽程、競賽規程及報名方式公布後會更新在這裡。</p></div></div>
@@ -174,17 +186,33 @@ event_info = page_header("EVENT DETAILS / THE TOURNAMENT", "賽事資訊", "新�
       </div>
       <div class="info-layout">
         <div class="info-copy"><span class="eyebrow">ABOUT THE GAMES</span><h2>賀歲相聚，<br>一起踢出新年好球。</h2><p>2027 臺中賀歲盃全國足球邀請賽將於大甲體育場舉行。歡迎關注賽事公告，掌握活動與對戰資訊。</p></div>
-        <div class="info-list"><div><span>活動名稱</span><strong>2027 臺中賀歲盃全國足球邀請賽</strong></div><div><span>報名與分組</span><strong>依大會後續公告</strong></div><div><span>正式賽程</span><strong>依大會後續公告</strong></div><div><span>主辦單位</span><strong>臺中市海線足球協會<br>臺中市山海屯運動協會</strong></div></div>
+        <div class="info-list"><div><span>活動名稱</span><strong>2027 臺中賀歲盃全國足球邀請賽</strong></div><div><span>比賽組別</span><strong>U15、U12、U10、U8、U6、U40 爸爸組、U18 媽媽組</strong></div><div><span>報名日期</span><strong>2026/12/13–12/18</strong></div><div><span>比賽人制</span><strong>五人制，每隊 14 位、隊職員 3 位</strong></div><div><span>正式賽程</span><strong>活動前兩週公告</strong></div><div><span>主辦單位</span><strong>臺中市海線足球協會<br>臺中市山海屯運動協會</strong></div></div>
       </div>
-      <div class="inline-banner"><p>比賽組別、報名方式、每日場次和報到細節，以正式競賽規程與大會公告為準。</p><a href="announcements.html">大會公告</a></div>
+      <div class="content-title"><h2>活動流程</h2></div>
+      <div class="detail-grid rules-summary"><article class="detail-card"><h3>1/22（五）分組預賽</h3><p>07:00–08:00 球隊報到<br>08:00–17:00 分組預賽</p></article><article class="detail-card"><h3>1/23（六）分組複賽</h3><p>07:00–08:00 球隊報到<br>08:00–17:00 分組複賽</p></article><article class="detail-card"><h3>1/24（日）分組決賽</h3><p>07:00–08:00 球隊報到<br>08:00–14:00 分組決賽<br>14:00–17:00 頒獎、閉幕</p></article><article class="detail-card"><h3>報名及聯絡</h3><p>電子報名：協會官網，並加入賽事 LINE 群組。<br>趙志宏總幹事：<a href="tel:0963176897">0963-176897</a></p><a class="text-action" href="https://www.ctfatw.com/" target="_blank" rel="noopener noreferrer">協會官網</a></article></div>
+      <div class="inline-banner"><p>各組參賽資格、比賽時間及獎勵請參閱 12/20 版競賽規程。</p><a href="regulations.html">查看競賽規程</a></div>
     </section>"""
 
 
-regulations = page_header("RULES / TOURNAMENT GUIDE", "競賽規程", "賽事規範與重要提醒將依官方文件更新。") + """
+regulations = page_header("RULES / TOURNAMENT GUIDE", "競賽規程", "參賽資格、競賽辦法及獎勵規定。") + f"""
     <section class="container content-section"><div class="regulations-card">
       <div class="regulations-art" aria-hidden="true"><span>2027</span><strong>賀</strong><span>RULES</span></div>
-      <div class="regulations-copy"><span class="tag tag-muted">尚未公布</span><h2>競賽規程尚未公布</h2><p>歲組資格、比賽規則、賽制、報名與獎勵辦法，將於正式公布後更新，請以主辦單位公告的競賽規程為準。</p><a href="announcements.html" class="button-solid">查看大會公告</a><a class="text-action pdf-link" data-regulations-pdf target="_blank" rel="noopener noreferrer" hidden>開啟正式競賽規程 PDF</a></div>
-    </div></section>"""
+      <div class="regulations-copy"><span class="tag tag-muted">規程已公告</span><h2>正式競賽規程已提供</h2><p>2027 臺中賀歲盃全國足球邀請賽｜12/20 版完整 PDF，共 11 頁。</p><a href="{REGULATIONS_PDF}" class="button-solid" download>下載競賽規程 PDF</a><a class="text-action pdf-link" href="{REGULATIONS_PDF}" data-regulations-pdf target="_blank" rel="noopener noreferrer">開啟正式競賽規程 PDF</a></div>
+    </div>
+      <div class="content-title rules-heading"><h2>競賽組別與資格</h2></div>
+      <div class="rules-table-wrap"><table class="rules-table"><thead><tr><th scope="col">組別</th><th scope="col">出生日期資格</th><th scope="col">比賽時間</th></tr></thead><tbody>{GROUP_ROWS}</tbody></table></div>
+      <p class="page-footnote">U15、U12、U10、U8 分上下半場，中場休息 3 分鐘。成人組出生資格依原 PDF 列示。</p>
+      <div class="content-title rules-heading"><h2>競賽辦法與獎勵</h2></div>
+      <div class="detail-grid rules-summary">
+        <article class="detail-card"><h3>比賽人制及用球</h3><p>五人制；每隊 14 位、隊職員 3 位。採低彈 4 號球及中華民國足球協會審定之最新五人制規則。</p></article>
+        <article class="detail-card"><h3>小組積分與同分</h3><p>勝 3 分、和 1 分、敗 0 分。平手不延長，每隊各派一名選手輪流踢點球，做為同分時的勝負判決；三隊以上同分依正式規程排序。</p></article>
+        <article class="detail-card"><h3>淘汰賽及決賽</h3><p>淘汰賽平手不延長，直接 PK 3 球；準決賽及決賽平手直接 PK 5 球。</p></article>
+        <article class="detail-card"><h3>獎勵辦法</h3><p>每位參賽者獎牌一枚；各組依報名隊數頒發獎盃（8 隊取 1 隊）；各歲組冠軍保障 2027 臺中港盃正取資格。</p></article>
+      </div>
+      <div class="content-title rules-heading"><h2>完整競賽規程</h2></div>
+      <object class="rules-pdf" data="{REGULATIONS_PDF}#view=FitH" type="application/pdf" aria-label="賀歲盃競賽規程 PDF 預覽"><p>若瀏覽器不支援 PDF 預覽，請<a href="{REGULATIONS_PDF}" target="_blank" rel="noopener noreferrer">開啟完整 PDF</a>。</p></object>
+      <p class="page-footnote">以上為規程重點摘要，完整競賽辦法以大會正式 PDF 及最新公告為準。</p>
+    </section>"""
 
 
 venue = page_header("THE VENUE / TAICHUNG", "比賽場地", "2027 賀歲盃，相約大甲體育場。") + """
@@ -194,13 +222,16 @@ venue = page_header("THE VENUE / TAICHUNG", "比賽場地", "2027 賀歲盃，�
     </section>"""
 
 
-partners = page_header("ORGANIZERS / PARTNERS", "相關單位", "感謝各單位共同支持賀歲盃足球盛會。") + """
+partners = page_header("ORGANIZERS / PARTNERS", "相關單位", "感謝各單位共同支持賀歲盃足球盛會。") + f"""
     <section class="container content-section"><div class="partner-grid">
       <article class="partner-card"><span class="partner-type">指導單位 / GUIDANCE</span><span class="partner-emblem" aria-hidden="true">指</span><h2>臺中市政府運動局</h2></article>
       <article class="partner-card"><span class="partner-type">主辦單位 / ORGANIZER</span><span class="partner-emblem" aria-hidden="true">主</span><h2>臺中市海線足球協會</h2><a href="https://www.ctfatw.com/" target="_blank" rel="noopener noreferrer">官方網站</a></article>
-      <article class="partner-card"><span class="partner-type">主辦單位 / ORGANIZER</span><span class="partner-emblem" aria-hidden="true">主</span><h2>臺中市山海屯運動協會</h2></article>
+      <article class="partner-card"><span class="partner-type">主辦單位 / ORGANIZER</span><a class="partner-logo" href="{SHANHAITUN_URL}" target="_blank" rel="noopener noreferrer"><img src="assets/山海屯_logo.jpg" alt="臺中市山海屯運動協會官方標誌" loading="lazy"></a><h2>臺中市山海屯運動協會</h2><a href="{SHANHAITUN_URL}" target="_blank" rel="noopener noreferrer">Facebook</a></article>
+      <article class="partner-card"><span class="partner-type">協辦單位 / SUPPORT</span><span class="partner-emblem" aria-hidden="true">協</span><h2>臺中市大安區體育會</h2></article>
+      <article class="partner-card"><span class="partner-type">協辦單位 / SUPPORT</span><span class="partner-emblem" aria-hidden="true">協</span><h2>臺中市大安區體育會足球委員會</h2></article>
+      <article class="partner-card"><span class="partner-type">協辦單位 / SUPPORT</span><span class="partner-emblem" aria-hidden="true">協</span><h2>臺中市私立大自然幼兒園</h2></article>
       <article class="partner-card"><span class="partner-type">協辦單位 / SUPPORT</span><span class="partner-emblem" aria-hidden="true">協</span><h2>創睿汽車股份有限公司</h2></article>
-    </div><p class="page-footnote">單位名稱依活動主視覺列示。</p></section>"""
+    </div><p class="page-footnote">單位名稱依 12/20 版競賽規程及活動主視覺列示。</p></section>"""
 
 
 about = page_header("OUR STORY / NEW YEAR CUP", "關於賀歲盃", "以足球迎接新的一年，讓熱情在球場相遇。") + """
