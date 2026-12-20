@@ -186,7 +186,7 @@ event_info = page_header("EVENT DETAILS / THE TOURNAMENT", "賽事資訊", "新�
       </div>
       <div class="info-layout">
         <div class="info-copy"><span class="eyebrow">ABOUT THE GAMES</span><h2>賀歲相聚，<br>一起踢出新年好球。</h2><p>2027 臺中賀歲盃全國足球邀請賽將於大甲體育場舉行。歡迎關注賽事公告，掌握活動與對戰資訊。</p></div>
-        <div class="info-list"><div><span>活動名稱</span><strong>2027 臺中賀歲盃全國足球邀請賽</strong></div><div><span>比賽組別</span><strong>U15、U12、U10、U8、U6、U40 爸爸組、U18 媽媽組</strong></div><div><span>報名日期</span><strong>2026/12/13–12/18</strong></div><div><span>比賽人制</span><strong>五人制，每隊 14 位、隊職員 3 位</strong></div><div><span>正式賽程</span><strong>活動前兩週公告</strong></div><div><span>主辦單位</span><strong>臺中市海線足球協會<br>臺中市山海屯運動協會</strong></div></div>
+        <div class="info-list"><div><span>活動名稱</span><strong>2027 臺中賀歲盃全國足球邀請賽</strong></div><div><span>比賽組別</span><strong>U15、U12、U10、U8、U6、U40 爸爸組、U18 媽媽組</strong></div><div><span>報名日期</span><strong>2026/12/13–12/18</strong></div><div><span>比賽人制</span><strong>五人制，每隊最多 14 位、隊職員 3 位</strong></div><div><span>正式賽程</span><strong>活動前兩週公告</strong></div><div><span>主辦單位</span><strong>臺中市海線足球協會<br>臺中市山海屯運動協會</strong></div></div>
       </div>
       <div class="content-title"><h2>活動流程</h2></div>
       <div class="detail-grid rules-summary"><article class="detail-card"><h3>1/22（五）分組預賽</h3><p>07:00–08:00 球隊報到<br>08:00–17:00 分組預賽</p></article><article class="detail-card"><h3>1/23（六）分組複賽</h3><p>07:00–08:00 球隊報到<br>08:00–17:00 分組複賽</p></article><article class="detail-card"><h3>1/24（日）分組決賽</h3><p>07:00–08:00 球隊報到<br>08:00–14:00 分組決賽<br>14:00–17:00 頒獎、閉幕</p></article><article class="detail-card"><h3>報名及聯絡</h3><p>電子報名：協會官網，並加入賽事 LINE 群組。<br>趙志宏總幹事：<a href="tel:0963176897">0963-176897</a></p><a class="text-action" href="https://www.ctfatw.com/" target="_blank" rel="noopener noreferrer">協會官網</a></article></div>
@@ -204,7 +204,7 @@ regulations = page_header("RULES / TOURNAMENT GUIDE", "競賽規程", "參賽資
       <p class="page-footnote">U15、U12、U10、U8 分上下半場，中場休息 3 分鐘。成人組出生資格依原 PDF 列示。</p>
       <div class="content-title rules-heading"><h2>競賽辦法與獎勵</h2></div>
       <div class="detail-grid rules-summary">
-        <article class="detail-card"><h3>比賽人制及用球</h3><p>五人制；每隊 14 位、隊職員 3 位。採低彈 4 號球及中華民國足球協會審定之最新五人制規則。</p></article>
+        <article class="detail-card"><h3>比賽人制及用球</h3><p>五人制；每隊最多 14 位、隊職員 3 位。採低彈 4 號球及中華民國足球協會審定之最新五人制規則。</p></article>
         <article class="detail-card"><h3>小組積分與同分</h3><p>勝 3 分、和 1 分、敗 0 分。平手不延長，每隊各派一名選手輪流踢點球，做為同分時的勝負判決；三隊以上同分依正式規程排序。</p></article>
         <article class="detail-card"><h3>淘汰賽及決賽</h3><p>淘汰賽平手不延長，直接 PK 3 球；準決賽及決賽平手直接 PK 5 球。</p></article>
         <article class="detail-card"><h3>獎勵辦法</h3><p>每位參賽者獎牌一枚；各組依報名隊數頒發獎盃（8 隊取 1 隊）；各歲組冠軍保障 2027 臺中港盃正取資格。</p></article>

@@ -1,6 +1,5 @@
 // Add organizer-confirmed information here when it is released.
-// All arrays start empty because the supplied key visual contains no fixtures,
-// scorers, age groups or other announcements.
+// Age groups and regulations are confirmed; fixtures and scorers are pending.
 window.NEW_YEAR_CUP_DATA = {
   groups: ["U15", "U12", "U10", "U8", "U6", "U40 爸爸組", "U18 媽媽組"],
   fixtures: [],
