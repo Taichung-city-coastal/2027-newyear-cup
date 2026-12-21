@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 EVENT_NAME = "2027 臺中賀歲盃全國足球邀請賽"
-REGULATIONS_PDF = "assets/regulations-20261220.pdf"
+REGULATIONS_PDF = "assets/regulations-20261220.pdf?v=20261221"
 SHANHAITUN_URL = "https://www.facebook.com/photo/?fbid=122103609578809957&amp;set=a.122103609590809957"
 GROUP_RULES = [
     ("U15", "2011/09/01 以後出生", "25 分鐘"),
@@ -127,7 +127,7 @@ home = """
         <a href="regulations.html" class="quick-card"><span class="quick-index">03 / REGULATIONS</span><span class="quick-body"><strong>競賽規程</strong></span><span class="quick-bottom">賽制與競賽相關規定</span></a>
         <a href="venue-map.html" class="quick-card"><span class="quick-index">04 / LOCATION</span><span class="quick-body"><strong>比賽場地</strong></span><span class="quick-bottom">大甲體育場及交通資訊</span></a>
       </div>
-      <div class="home-update"><span class="update-label"><span class="pulse-dot"></span> 賽事提醒</span><p>12/20 版競賽規程已提供，請確認各組資格及比賽規則。</p><a href="regulations.html">查看競賽規程</a></div>
+      <div class="home-update"><span class="update-label"><span class="pulse-dot"></span> 賽事提醒</span><p>12/20 版競賽規程已更新，請確認各組資格及比賽規則。</p><a href="regulations.html">查看競賽規程</a></div>
     </section>"""
 
 
@@ -197,7 +197,7 @@ event_info = page_header("EVENT DETAILS / THE TOURNAMENT", "賽事資訊", "新�
 regulations = page_header("RULES / TOURNAMENT GUIDE", "競賽規程", "參賽資格、競賽辦法及獎勵規定。") + f"""
     <section class="container content-section"><div class="regulations-card">
       <div class="regulations-art" aria-hidden="true"><span>2027</span><strong>賀</strong><span>RULES</span></div>
-      <div class="regulations-copy"><span class="tag tag-muted">規程已公告</span><h2>正式競賽規程已提供</h2><p>2027 臺中賀歲盃全國足球邀請賽｜12/20 版完整 PDF，共 11 頁。</p><a href="{REGULATIONS_PDF}" class="button-solid" download>下載競賽規程 PDF</a><a class="text-action pdf-link" href="{REGULATIONS_PDF}" data-regulations-pdf target="_blank" rel="noopener noreferrer">開啟正式競賽規程 PDF</a></div>
+      <div class="regulations-copy"><span class="tag tag-muted">規程已公告</span><h2>2027 賀歲盃競賽規程</h2><p>2027 臺中賀歲盃全國足球邀請賽｜12/20 版完整 PDF，共 12 頁。</p><a href="{REGULATIONS_PDF}" class="button-solid" download>下載競賽規程 PDF</a><a class="text-action pdf-link" href="{REGULATIONS_PDF}" data-regulations-pdf target="_blank" rel="noopener noreferrer">開啟正式競賽規程 PDF</a></div>
     </div>
       <div class="content-title rules-heading"><h2>競賽組別與資格</h2></div>
       <div class="rules-table-wrap"><table class="rules-table"><thead><tr><th scope="col">組別</th><th scope="col">出生日期資格</th><th scope="col">比賽時間</th></tr></thead><tbody>{GROUP_ROWS}</tbody></table></div>

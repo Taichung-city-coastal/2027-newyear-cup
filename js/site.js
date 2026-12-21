@@ -208,7 +208,7 @@
     pdfAnchor.hidden = false;
     const title = document.querySelector(".regulations-copy h2");
     const status = document.querySelector(".regulations-copy .tag");
-    if (title) title.textContent = "正式競賽規程已提供";
+    if (title) title.textContent = "2027 賀歲盃競賽規程";
     if (status) status.textContent = "規程已公告";
   }
 })();
