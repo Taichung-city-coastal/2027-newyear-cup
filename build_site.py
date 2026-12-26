@@ -127,7 +127,7 @@ home = """
         <a href="regulations.html" class="quick-card"><span class="quick-index">03 / REGULATIONS</span><span class="quick-body"><strong>競賽規程</strong></span><span class="quick-bottom">賽制與競賽相關規定</span></a>
         <a href="venue-map.html" class="quick-card"><span class="quick-index">04 / LOCATION</span><span class="quick-body"><strong>比賽場地</strong></span><span class="quick-bottom">大甲體育場及交通資訊</span></a>
       </div>
-      <div class="home-update"><span class="update-label"><span class="pulse-dot"></span> 賽事提醒</span><p>12/20 版競賽規程已更新，請確認各組資格及比賽規則。</p><a href="regulations.html">查看競賽規程</a></div>
+      <div class="home-update"><span class="update-label"><span class="pulse-dot"></span> 報名延期</span><p>賀歲盃報名延至 2027/1/3 23:59（臺灣時間）。</p><a href="announcements.html#official-announcements">查看延期公告</a></div>
     </section>"""
 
 
@@ -186,8 +186,11 @@ event_info = page_header("EVENT DETAILS / THE TOURNAMENT", "賽事資訊", "新�
       </div>
       <div class="info-layout">
         <div class="info-copy"><span class="eyebrow">ABOUT THE GAMES</span><h2>賀歲相聚，<br>一起踢出新年好球。</h2><p>2027 臺中賀歲盃全國足球邀請賽將於大甲體育場舉行。歡迎關注賽事公告，掌握活動與對戰資訊。</p></div>
-        <div class="info-list"><div><span>活動名稱</span><strong>2027 臺中賀歲盃全國足球邀請賽</strong></div><div><span>比賽組別</span><strong>U15、U12、U10、U8、U6、U40 爸爸組、U18 媽媽組</strong></div><div><span>報名日期</span><strong>2026/12/13–12/18</strong></div><div><span>比賽人制</span><strong>五人制，每隊最多 14 位、隊職員 3 位</strong></div><div><span>正式賽程</span><strong>活動前兩週公告</strong></div><div><span>主辦單位</span><strong>臺中市海線足球協會<br>臺中市山海屯運動協會</strong></div></div>
+        <div class="info-list"><div><span>活動名稱</span><strong>2027 臺中賀歲盃全國足球邀請賽</strong></div><div><span>比賽組別</span><strong>U15、U12、U10、U8、U6、U40 爸爸組、U18 媽媽組</strong></div><div><span>比賽人制</span><strong>五人制，每隊最多 14 位、隊職員 3 位</strong></div><div><span>正式賽程</span><strong>活動前兩週公告</strong></div><div><span>主辦單位</span><strong>臺中市海線足球協會<br>臺中市山海屯運動協會</strong></div></div>
       </div>
+      <div class="content-title" id="registration-dates"><h2>最新報名時程（臺灣時間）</h2></div>
+      <div class="info-list"><div><span>報名截止（已延期）</span><strong>2027/1/3 23:59</strong></div><div><span>錄取公告</span><strong>2027/1/4 12:59</strong></div><div><span>球員名單截止</span><strong>2027/1/8 23:59</strong></div><div><span>繳費截止</span><strong>2027/1/15 23:59</strong></div></div>
+      <div class="inline-banner"><p>報名與相關截止時間以最新延期公告為準。</p><a href="https://www.ctfatw.com/" target="_blank" rel="noopener noreferrer">前往協會官網報名</a></div>
       <div class="content-title"><h2>活動流程</h2></div>
       <div class="detail-grid rules-summary"><article class="detail-card"><h3>1/22（五）分組預賽</h3><p>07:00–08:00 球隊報到<br>08:00–17:00 分組預賽</p></article><article class="detail-card"><h3>1/23（六）分組複賽</h3><p>07:00–08:00 球隊報到<br>08:00–17:00 分組複賽</p></article><article class="detail-card"><h3>1/24（日）分組決賽</h3><p>07:00–08:00 球隊報到<br>08:00–14:00 分組決賽<br>14:00–17:00 頒獎、閉幕</p></article><article class="detail-card"><h3>報名及聯絡</h3><p>電子報名：協會官網，並加入賽事 LINE 群組。<br>趙志宏總幹事：<a href="tel:0963176897">0963-176897</a></p><a class="text-action" href="https://www.ctfatw.com/" target="_blank" rel="noopener noreferrer">協會官網</a></article></div>
       <div class="inline-banner"><p>各組參賽資格、比賽時間及獎勵請參閱 12/20 版競賽規程。</p><a href="regulations.html">查看競賽規程</a></div>
@@ -197,7 +200,7 @@ event_info = page_header("EVENT DETAILS / THE TOURNAMENT", "賽事資訊", "新�
 regulations = page_header("RULES / TOURNAMENT GUIDE", "競賽規程", "參賽資格、競賽辦法及獎勵規定。") + f"""
     <section class="container content-section"><div class="regulations-card">
       <div class="regulations-art" aria-hidden="true"><span>2027</span><strong>賀</strong><span>RULES</span></div>
-      <div class="regulations-copy"><span class="tag tag-muted">規程已公告</span><h2>2027 賀歲盃競賽規程</h2><p>2027 臺中賀歲盃全國足球邀請賽｜12/20 版完整 PDF，共 12 頁。</p><a href="{REGULATIONS_PDF}" class="button-solid" download>下載競賽規程 PDF</a><a class="text-action pdf-link" href="{REGULATIONS_PDF}" data-regulations-pdf target="_blank" rel="noopener noreferrer">開啟正式競賽規程 PDF</a></div>
+      <div class="regulations-copy"><span class="tag tag-muted">規程已公告</span><h2>2027 賀歲盃競賽規程</h2><p>2027 臺中賀歲盃全國足球邀請賽｜12/20 版完整 PDF，共 12 頁。</p><p>報名截止已延至 2027/1/3 23:59（臺灣時間），最新報名時程以<a href="announcements.html#official-announcements">延期公告</a>為準。</p><a href="{REGULATIONS_PDF}" class="button-solid" download>下載競賽規程 PDF</a><a class="text-action pdf-link" href="{REGULATIONS_PDF}" data-regulations-pdf target="_blank" rel="noopener noreferrer">開啟正式競賽規程 PDF</a></div>
     </div>
       <div class="content-title rules-heading"><h2>競賽組別與資格</h2></div>
       <div class="rules-table-wrap"><table class="rules-table"><thead><tr><th scope="col">組別</th><th scope="col">出生日期資格</th><th scope="col">比賽時間</th></tr></thead><tbody>{GROUP_ROWS}</tbody></table></div>
